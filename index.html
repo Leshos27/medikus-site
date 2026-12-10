@@ -61,19 +61,19 @@ nav a:hover{color:var(--ink);background:var(--pet2)}
 .stars{color:#ffc857;letter-spacing:2px}
 .scene{width:100%;height:auto;display:block}
 /* анимации */
-.tail{transform-box:view-box;transform-origin:150px 214px;animation:wag .45s ease-in-out infinite alternate}
-@keyframes wag{from{transform:rotate(-20deg)}to{transform:rotate(28deg)}}
-.dhead{transform-box:view-box;transform-origin:300px 205px;animation:tilt 4s ease-in-out infinite}
+.tail{transform-box:view-box;transform-origin:150px 214px;animation:wag .9s ease-in-out 4}
+@keyframes wag{0%,100%{transform:rotate(0)}25%{transform:rotate(-20deg)}75%{transform:rotate(28deg)}}
+.dhead{transform-box:view-box;transform-origin:300px 205px;animation:tilt 4s ease-in-out 1}
 @keyframes tilt{0%,70%,100%{transform:rotate(0)}80%,90%{transform:rotate(-7deg)}}
-.paw{transform-box:view-box;transform-origin:420px 238px;animation:swipe 2.4s ease-in-out infinite}
+.paw{transform-box:view-box;transform-origin:420px 238px;animation:swipe 2.4s ease-in-out 2}
 @keyframes swipe{0%,40%,100%{transform:rotate(0)}52%{transform:rotate(28deg)}62%{transform:rotate(-4deg)}}
-.yarn{animation:roll 2.4s ease-in-out infinite}
-.yarn g{transform-box:fill-box;transform-origin:center;animation:spin 2.4s ease-in-out infinite}
+.yarn{animation:roll 2.4s ease-in-out 2}
+.yarn g{transform-box:fill-box;transform-origin:center;animation:spin 2.4s ease-in-out 2}
 @keyframes roll{0%,50%,100%{transform:translateX(0)}66%{transform:translateX(-46px)}84%{transform:translateX(-10px)}}
 @keyframes spin{0%,50%,100%{transform:rotate(0)}66%{transform:rotate(-200deg)}84%{transform:rotate(-40deg)}}
-.ctail{transform-box:view-box;transform-origin:478px 300px;animation:sway 3s ease-in-out infinite alternate}
-@keyframes sway{from{transform:rotate(-6deg)}to{transform:rotate(8deg)}}
-.blink{transform-box:fill-box;transform-origin:center;animation:blink 5s infinite}
+.ctail{transform-box:view-box;transform-origin:478px 300px;animation:sway 3s ease-in-out 1}
+@keyframes sway{0%,100%{transform:rotate(0)}30%{transform:rotate(-6deg)}70%{transform:rotate(8deg)}}
+.blink{transform-box:fill-box;transform-origin:center;animation:blink 5s 1}
 @keyframes blink{0%,94%,100%{transform:scaleY(1)}96%{transform:scaleY(.1)}}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 /* разделы */
