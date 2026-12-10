@@ -62,7 +62,7 @@ nav a:hover{color:var(--ink);background:var(--pet2)}
 .scene{width:100%;height:auto;display:block}
 /* анимации */
 .tail{transform-box:view-box;transform-origin:150px 214px;animation:wag .45s ease-in-out infinite alternate}
-@keyframes wag{from{transform:rotate(-14deg)}to{transform:rotate(22deg)}}
+@keyframes wag{from{transform:rotate(-20deg)}to{transform:rotate(28deg)}}
 .dhead{transform-box:view-box;transform-origin:300px 205px;animation:tilt 4s ease-in-out infinite}
 @keyframes tilt{0%,70%,100%{transform:rotate(0)}80%,90%{transform:rotate(-7deg)}}
 .paw{transform-box:view-box;transform-origin:420px 238px;animation:swipe 2.4s ease-in-out infinite}
@@ -75,7 +75,7 @@ nav a:hover{color:var(--ink);background:var(--pet2)}
 @keyframes sway{from{transform:rotate(-6deg)}to{transform:rotate(8deg)}}
 .blink{transform-box:fill-box;transform-origin:center;animation:blink 5s infinite}
 @keyframes blink{0%,94%,100%{transform:scaleY(1)}96%{transform:scaleY(.1)}}
-@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 /* разделы */
 .head{display:flex;flex-wrap:wrap;align-items:end;justify-content:space-between;gap:12px 32px;margin-bottom:34px}
 .head p{color:var(--mute);max-width:36em}
@@ -526,7 +526,7 @@ footer a{color:#fff}
  }
  function go(id,scroll){
   if(!ids.includes(id)||id===cur)return;
-  if(still.matches){render(id)}else{
+  {
    leaves.classList.remove('in');leaves.classList.add('out');
    setTimeout(()=>{render(id);leaves.classList.remove('out');void leaves.offsetWidth;leaves.classList.add('in')},280);
   }
